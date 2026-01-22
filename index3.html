@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Nebula | Animated Login Experience</title>
+    <!-- Importing Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Importing Icons (Phosphor Icons for a clean look) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Main Card Container -->
+    <div class="container" id="container">
+        
+        <!-- Sign Up Form -->
+        <div class="form-container sign-up-container">
+            <form id="signupForm">
+                <h1>Create Account</h1>
+                <div class="social-container">
+                    <a href="#" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#" aria-label="Google"><i class="ph ph-google-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="#" aria-label="Github"><i class="ph ph-github-logo"></i></a>
+                </div>
+                <span>or use your email for registration</span>
+                
+                <div class="input-group">
+                    <input type="text" placeholder="Name" id="regName" required />
+                    <i class="ph ph-user"></i>
+                </div>
+                
+                <div class="input-group">
+                    <input type="email" placeholder="Email" id="regEmail" required />
+                    <i class="ph ph-envelope"></i>
+                </div>
+                
+                <div class="input-group">
+                    <input type="password" placeholder="Password" id="regPass" required />
+                    <i class="ph ph-lock-key"></i>
+                </div>
+
+                <button type="submit" class="action-btn">Sign Up</button>
+            </form>
+        </div>
+
+        <!-- Sign In Form -->
+        <div class="form-container sign-in-container">
+            <form id="loginForm">
+                <h1>Sign In</h1>
+                <div class="social-container">
+                    <a href="#" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#" aria-label="Google"><i class="ph ph-google-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                </div>
+                <span>or use your account</span>
+                
+                <div class="input-group">
+                    <input type="email" placeholder="Email" id="loginEmail" required />
+                    <i class="ph ph-envelope"></i>
+                </div>
+                
+                <div class="input-group">
+                    <input type="password" placeholder="Password" id="loginPass" required />
+                    <i class="ph ph-lock-key"></i>
+                </div>
+                
+                <a href="#" class="forgot-pass" id="forgotLink">Forgot your password?</a>
+                <button type="submit" class="action-btn">Sign In</button>
+            </form>
+        </div>
+
+        <!-- Overlay Panel for Animation -->
+        <div class="overlay-container">
+            <div class="overlay">
+                <!-- Left Overlay (Visible when Sign Up is active) -->
+                <div class="overlay-panel overlay-left">
+                    <h1>Welcome Back!</h1>
+                    <p>To keep connected with us please login with your personal info</p>
+                    <button class="ghost" id="signIn">Sign In</button>
+                </div>
+                <!-- Right Overlay (Visible when Sign In is active) -->
+                <div class="overlay-panel overlay-right">
+                    <h1>Hello, Friend!</h1>
+                    <p>Enter your personal details and start your journey with us</p>
+                    <button class="ghost" id="signUp">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Element -->
+    <div id="toast">Message here</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
